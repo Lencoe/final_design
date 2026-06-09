@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Results Summary Component</title>
+
+  <link rel="icon" href="./assets/images/favicon-32x32.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<main class="card">
+
+  <!-- LEFT SIDE -->
+  <section class="result">
+    <h3>Your Result</h3>
+
+    <div class="circle">
+      <h1 id="score">0</h1>
+      <p>of 100</p>
+    </div>
+
+    <h2 id="rating">Great</h2>
+
+    <p class="desc">
+      You scored higher than 65% of the people who have taken these tests.
+    </p>
+  </section>
+
+  <!-- RIGHT SIDE -->
+  <section class="summary">
+    <h3>Summary</h3>
+
+    <div id="summary-container"></div>
+
+    <button id="btn">Continue</button>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
